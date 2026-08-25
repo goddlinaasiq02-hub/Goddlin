@@ -1,0 +1,6 @@
+{
+  "name": "ApexTrader AI",
+  "description": "Real-time AI trading bot and market trend monitor for stocks and cryptocurrency with live signals, algorithmic strategies, and portfolio analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

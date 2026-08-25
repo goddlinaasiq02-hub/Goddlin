@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Candlestick 1 (left) -->
+    <path
+        android:pathData="M35,38 L35,74"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00E676" />
+    <path
+        android:pathData="M31,46 L39,46 L39,66 L31,66 Z"
+        android:fillColor="#00E676" />
+
+    <!-- Candlestick 2 (center-left) -->
+    <path
+        android:pathData="M49,32 L49,70"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FF5252" />
+    <path
+        android:pathData="M45,40 L53,40 L53,58 L45,58 Z"
+        android:fillColor="#FF5252" />
+
+    <!-- Candlestick 3 (center-right) -->
+    <path
+        android:pathData="M63,26 L63,68"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00E676" />
+    <path
+        android:pathData="M59,34 L67,34 L67,52 L59,52 Z"
+        android:fillColor="#00E676" />
+
+    <!-- Candlestick 4 (right) -->
+    <path
+        android:pathData="M77,22 L77,60"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00E676" />
+    <path
+        android:pathData="M73,26 L81,26 L81,44 L73,44 Z"
+        android:fillColor="#00E676" />
+
+    <!-- Upward Trend Line & AI Pulse -->
+    <path
+        android:pathData="M25,72 L42,56 L56,62 L78,32 L88,24"
+        android:strokeWidth="3.5"
+        android:strokeColor="#00F0FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Trend line glow point at head -->
+    <path
+        android:pathData="M88,24 m -4, 0 a 4,4 0 1,0 8,0 a 4,4 0 1,0 -8,0"
+        android:fillColor="#FFFFFF" />
+
+    <!-- AI Bot Spark / Diamond Emblem at center bottom -->
+    <path
+        android:pathData="M54,68 L59,75 L54,82 L49,75 Z"
+        android:fillColor="#00E676" />
+</vector>
